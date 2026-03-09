@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Dynamic Background -->
+    <div class="dynamic-bg">
+        <div class="particles" id="particles"></div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="logo">Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="floating-shapes">
+            <div class="shape"></div>
+            <div class="shape"></div>
+            <div class="shape"></div>
+        </div>
+        <div class="hero-content">
+            <h1>Hi, I'm Nishit Bhalerao</h1>
+            <p class="subtitle">Fullstack Developer & Blockchain Developer</p>
+            <p class="description">I create beautiful and functional digital experiences that help businesses grow and stand out in the digital world.</p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-primary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section about" id="about">
+        <div class="about-content">
+            <div class="profile-image">
+                <img src="Me.jpeg" alt="Nishit's Profile Picture">
+            </div>
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>I'm a passionate developer with expertise in creating modern, responsive web applications. I love turning ideas into reality through clean code and beautiful design.</p>
+                <p>Blockchain Technology student at SPPU with hands-on exposure to smart contracts and Web3 concepts. Actively learning, building, and preparing for a career in decentralized application development. I can help clients achieve their digital goals through innovative solutions and creative thinking.</p>
+                <div class="skills">
+                    <span class="skill-tag">HTML/CSS</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">UI/UX Design</span>
+                    <span class="skill-tag">Node.js</span>
+                    <span class="skill-tag">Python</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section projects" id="projects">
+        <div class="projects-content">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">🚀</div>
+                    <h3>E-Commerce Platform</h3>
+                    <p>A full-featured online shopping platform with payment integration and real-time inventory management.</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">📱</div>
+                    <h3>Mobile App Design</h3>
+                    <p>User-friendly mobile application interface with modern design principles and smooth animations.</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">🎨</div>
+                    <h3>Brand Identity</h3>
+                    <p>Complete brand identity design including logo, color scheme, and marketing materials.</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">💼</div>
+                    <h3>Corporate Website</h3>
+                    <p>Professional corporate website with CMS integration and responsive design across all devices.</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">🎯</div>
+                    <h3>Analytics Dashboard</h3>
+                    <p>Interactive data visualization dashboard with real-time metrics and customizable reports.</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">🌐</div>
+                    <h3>Social Platform</h3>
+                    <p>Social networking platform with user profiles, messaging, and content sharing features.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section contact" id="contact">
+        <div class="contact-content">
+            <h2>Get In Touch</h2>
+            <p>Have a project in mind? Let's work together to bring your ideas to life!</p>
+            <form class="contact-form" onsubmit="handleSubmit(event)"></form>
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+            <div class="social-links">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nishitbhalerao@gmail.com" target="_blank" class="social-link gmail-icon">
+                    <img src="gmail1.webp" alt="Gmail">
+                </a>
+                <a href="https://www.linkedin.com/in/nishit-bhalerao-851a7231a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="social-link linkedin-icon">
+                    <img src="link1.png" alt="LinkedIn">
+                </a>
+                <a href="https://www.instagram.com/nishit.bhalerao_?igsh=eGo3Z2hodndtZDkz" target="_blank" class="social-link instagram-icon">
+                    <img src="insta2.png" alt="Instagram">
+                </a>
+                <a href="https://github.com/nishitbhalerao" target="_blank" class="social-link github-icon">
+                    <img src="github1.png" alt="GitHub">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
